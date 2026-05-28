@@ -1,0 +1,17 @@
+.DS_Store
+.env
+.env.*
+*.sqlite
+*.sqlite3
+*.db
+*.log
+*.csv
+*.xlsx
+*.parquet
+*.pkl
+node_modules/
+__pycache__/
+.pytest_cache/
+.next/
+dist/
+build/
